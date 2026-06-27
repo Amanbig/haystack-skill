@@ -1,0 +1,11 @@
+{
+  "name": "haystack",
+  "version": "0.1.0",
+  "description": "Makes Claude a Haystack 2.x expert — correct RAG pipelines, custom Components, Agents, Tools, and State (verified against Haystack 2.28).",
+  "author": {
+    "name": "Amanpreet Singh"
+  },
+  "homepage": "https://github.com/Amanbig/haystack-skill",
+  "license": "MIT",
+  "keywords": ["haystack", "rag", "agents", "llm", "deepset", "pipelines"]
+}

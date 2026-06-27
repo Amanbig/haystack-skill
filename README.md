@@ -22,27 +22,38 @@ checklist, so Claude gets it right the first time.
 ## What's inside
 
 ```
-SKILL.md                              # core rules + the API Claude loads on demand
-references/
-  custom-components.md                # @component, output_types, serialization, variadic
-  agents-tools-state.md               # Agent, 3 Tool styles, State (2.28), ToolInvoker
-  rag-pipeline.md                     # end-to-end indexing + RAG query pipeline
-  migration-1x-to-2x.md               # deprecated 1.x → 2.x mapping table
+.claude-plugin/
+  plugin.json                         # makes this an installable Claude Code plugin
+  marketplace.json                    # one-command marketplace install
+skills/haystack/
+  SKILL.md                            # core rules + the API Claude loads on demand
+  references/
+    custom-components.md              # @component, output_types, serialization, variadic
+    agents-tools-state.md             # Agent, 3 Tool styles, State (2.28), ToolInvoker
+    rag-pipeline.md                   # end-to-end indexing + RAG query pipeline
+    migration-1x-to-2x.md             # deprecated 1.x → 2.x mapping table
 ```
 
 ## Install
 
-**As a Claude Code skill** — drop the folder into your skills directory:
+**Option A — as a plugin (recommended), one command in Claude Code:**
 
-```bash
-git clone https://github.com/<you>/haystack-skill.git
-mkdir -p ~/.claude/skills
-cp -r haystack-skill ~/.claude/skills/haystack
+```
+/plugin marketplace add Amanbig/haystack-skill
+/plugin install haystack@haystack-skill
 ```
 
-Claude Code auto-discovers it. Now ask anything Haystack — *"build a RAG pipeline over my
-PDFs"*, *"write a custom component that reranks documents"*, *"add a calculator tool to my
-agent"* — and Claude uses the correct 2.x API.
+**Option B — as a plain skill**, copy the skill folder into your skills directory:
+
+```bash
+git clone https://github.com/Amanbig/haystack-skill.git
+mkdir -p ~/.claude/skills
+cp -r haystack-skill/skills/haystack ~/.claude/skills/haystack
+```
+
+Either way, Claude Code auto-discovers it. Now ask anything Haystack — *"build a RAG
+pipeline over my PDFs"*, *"write a custom component that reranks documents"*, *"add a
+calculator tool to my agent"* — and Claude uses the correct 2.x API.
 
 ## What it gets right
 

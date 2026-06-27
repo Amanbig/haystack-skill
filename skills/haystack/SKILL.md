@@ -1,6 +1,6 @@
 ---
 name: haystack
-description: Expert guidance for building production AI applications with Haystack 2.x (deepset-ai) — RAG pipelines, custom Components, Agents, Tools, and State. Use this whenever the user is writing, debugging, or designing Haystack code, mentions Haystack, or builds pipelines/components/agents with the `haystack` Python package. Covers the correct 2.x API (NOT the deprecated 1.x API).
+description: Expert guidance for building production AI applications with Haystack 2.x (deepset-ai) — RAG pipelines, custom Components, Agents, Tools, and State. This skill should be used whenever the user writes, debugs, reviews, or designs Haystack code, mentions Haystack, or builds pipelines/components/agents with the `haystack`/`haystack-ai` Python package. It enforces the correct 2.x API and flags the deprecated 1.x API. Verified against Haystack 2.28.
 ---
 
 # Haystack 2.x Expert

@@ -1,0 +1,17 @@
+{
+  "name": "haystack-skill",
+  "owner": {
+    "name": "Amanpreet Singh"
+  },
+  "metadata": {
+    "description": "A Claude Code skill that makes Claude a Haystack 2.x expert.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "haystack",
+      "source": "./",
+      "description": "Correct Haystack 2.x API for RAG pipelines, custom Components, Agents, Tools, and State (verified against 2.28)."
+    }
+  ]
+}
